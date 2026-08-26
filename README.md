@@ -11,3 +11,5 @@ Este proyecto fue realizado para aprender Git.
 
 Esta sección fue agregada desde la rama desarrollo.
 
+Esta sección fue modificada desde la rama conflicto.
+
